@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Attendance Tracker</h1>
+            <p>Monitor, track, and plan your classes effectively.</p>
+        </header>
+
+        <section class="subject-form">
+            <h2>Add Subject</h2>
+            <form id="attendance-form">
+                <div class="form-group">
+                    <input type="text" id="subject-name" placeholder="Subject Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="total-classes" placeholder="Total Classes" min="0" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="attended-classes" placeholder="Attended Classes" min="0" required>
+                </div>
+                <button type="submit">Add Subject</button>
+            </form>
+        </section>
+
+        <section class="subject-list">
+            <h2>My Subjects</h2>
+            <div id="subjects-container" class="subjects-grid">
+                <!-- Subject Cards will be added here dynamically -->
+            </div>
+            <div class="calculate-action">
+                <button id="calculate-btn">Calculate Overall Attendance</button>
+            </div>
+        </section>
+
+        <section id="result-section" class="results hidden">
+            <h2>Attendance Report</h2>
+            <div id="results-container" class="results-grid">
+                <!-- Result cards will be added here -->
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
